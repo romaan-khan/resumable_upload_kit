@@ -1,0 +1,13 @@
+name: resumable_upload_kit
+description: "Chunked resumable uploads for Dart and Flutter with pause, resume, retry, progress, and serializable state over any transport."
+version: 0.1.0
+homepage: https://github.com/romaan-khan/resumable_upload_kit
+repository: https://github.com/romaan-khan/resumable_upload_kit
+issue_tracker: https://github.com/romaan-khan/resumable_upload_kit/issues
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+topics:
+  - network
+  - files
+dev_dependencies:
+  test: ^1.24.0
